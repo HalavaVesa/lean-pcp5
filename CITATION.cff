@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite this software."
+title: "Lean Formalization of Binary PCP(5) Undecidability"
+type: software
+authors:
+  - family-names: Halava
+    given-names: Vesa
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/HalavaVesa/lean-pcp5"
